@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentation by Francesco</title>
+     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="deck">
+
+
+ 
+    <section id="slide-opening" class="opening-slide">
+        <div class="opening-text-box">
+            <h1>Dream Milan</h1>
+            <p>Dream Milan is proposed as a new web presence for a creative brand focused on contemporary urban culture.</p>
+        </div>
+    </section>
+
+    <section id="slide-concept" class="concept-slide">
+        <div class="concept-text-box">
+            <h2>Expression and identity</h2>
+            <p>The website is designed as a minimal, elegant and modular platform, capable of evolving from an editorial project into a scalable creative company.
+               The visual identity reflects a premium and modern aesthetic, while micro-interactions and scroll-based animations enhance user engagement without overwhelming the content.</p>
+        </div>
+        <div class="concept-images">
+            <img src="pres.1..png" alt="Hero">
+        </div>
+
+    </section>
+
+    <section id="slide-why-onepage" class="hero-analysis">
+        <div class="hero__analysis">
+            <h2>Hero Section</h2>
+            <p> The Hero section represents the first point of contact between the user
+                and the Dream Milan project.
+                It is structured using a two-column layout, achieved through CSS Flexbox,
+                placing textual content on the left and a visual element on the right.
+                The HTML structure is intentionally minimal, relying on semantic class names
+                to ensure readability, scalability and easy maintenance.
+                Typography and spacing are carefully balanced to create an editorial and
+                contemporary aesthetic, consistent with the identity of a creative studio.
+            </p>
+        </div>
+        <div class="hero__analysis-image">
+            <img src="pres.hero.png" alt="Hero section CSS structure">
+        </div>
+
+    </div>
+
+</section>
+
+
+    <section id="slide-services" class="services-slide">
+        
+        <div class="services-text-box">
+            <h2>Services List</h2>
+            <p>The services section is built using an unordered HTML list ( <i>ul</i> with <i>li</i> elements), which provides a clear and semantic structure for grouped content. Each list item represents a single service and contains:
+                a clickable button (.service-title) for interaction;a hidden content area (.service-detail) that expands when selected; Default list styles are removed in CSS (list-style: none; padding: 0) to allow full visual control and create a clean, editorial layout.
+                This aproach improves readability and content hierarchy, allows easy integration of interactive behaviors (accordion-style expansion) using CSS and JavaScript.
+                The result is a structured yet flexible list that combines clarity, accessibility and subtle interactivity.</p>
+        </div>
+
+        <div class="services-images">
+            <img class="services-image-topright" src="s1.pres.png" alt="Services code 1">
+            <img class="services-image-bottomright" src="s2.pres.png" alt="Services code 2">
+        </div>
+        
+    </section>
+
+
+    <section id="slide-service" class="slide-service">
+        <div class="service-box">
+            <h2>The result achieved</h2>
+            <p>Thanks to the codes entered, we have obtained a responsive section with a catalogue of offers in list form. 
+            Clicking on the option will open a simple drop-down menu with a descriptive text. </p>
+        </div>
+        <div class="service-image">
+            <img src="s.3.png" alt="Service Image">
+        </div>
+        
+    </section>
+
+     <section id="nav-slide" class="nav-slide">
+        <div class="navigation-slide">
+            <h2>Navigation Bar</h2>
+            <p>This rule styles the navigation container. The <i>max-width</i> keeps the navigation aligned with the main content, while <i>margin: auto</i> centers it horizontally.
+            CSS is used to distribute space between the logo and the menu items, ensuring a clean and balanced layout.</p>
+            <p>The unordered list is converted into a horizontal menu using CSS. Default list styling is removed to achieve a minimal and modern appearence, while <i>gap</i> ensures constistent spacing between links</p>
+            <p>Navigation links are styled as clean text element with <i>nav a</i>, and on hover, link opacity is reduced to visually indicate interactivity without using aggressive effects or colors</p>
+        </div>
+        <div class="nav-images">
+            <img class="ns-image-topright"  src="selection.1.png" alt="Navigation">
+            <img class="ns-image-bottomright" src="selection.2.png" alt="Navigation 2">
+        </div>
+    </section>
+
+
+
+
+
+    <section id="slide-responsive" class="slide-responsive">
+        <div class="responsive-text-box">
+            <h2>Responsive Design</h2>
+            <p>The media query applies all enclosed CSS rules only when the screen width is 768 pixels or less, tipically tablet and mobile devices. 
+                Its purpose is to adapt the layout for smaller screens, ensuring readability and usability across devices. 
+                On smaller screens, the Hero layout switches from horizontal to vertical.
+                Text and image are stacked to avoid overcrowding and improve readability. 
+                The hero image becomes fully responsive, adapting to the width of the device.
+                Padding is adjusted to provide comfortable spacing while maximizing available screen space on smaller devices.
+            </p>
+        </div>
+        <div class="responsive-image">
+            <img src="resp.1.png" alt="Responsive design">   
+        </div>
+    </section> 
+
+     <section id="slide-js" class="slide-js">
+        <div class="js-text-box">
+            <h2>How does Javascript work here?</h2>
+            <p>Let's start from the beginning. The firs code is about <i>reveals</i>, and it selects all elements with the same class, storing them in NodeLists: these are the section animated.
+            The code <i>window.innerHeight</i> gets the height of the viewport and everything is tied by <i>.active</i> to a CSS transition. The animation begin when you scroll down.</p>
+            <p>The Hero animation waits until everything loads and adds <i>.animate</i> to <i>.hero</i></p>
+            <p>The last code, the ServiceItems one, select all <i>.service-item</i> elements and adds a click event. On click: Toggles <i>.active</i> on the parent <i>.service-item</i></p>
+        </div>
+
+        <div class="js-images">
+            <img class="js-image-topright" src="js.1.png" alt="JS Bars Image">
+            <img class="js-image-bottomright" src="js.2.png" alt="JS Bars Image 2">
+        </div>
+     </section> 
+
+
+
+     <section id="slide-footer" class="slide-footer">
+        <div class="footer-text-box">
+            <h2>Footer Style</h2>
+            <p>A white background and a subtle top border are used to visually separate the footer from the main content, while centered text and a smaller font size keep the section minimal and unobtrusive.
+                Then, with the code <i>.site-footer</i>, a full-width footer is created, independent from the page's main content width. The combination of viewport units (vw) and negative margins allows the footer background to span the entire screen, even when the rest of the layout is constrained by a max-width. 
+                the light grey background reinforces visual separation, while generous padding creates a calm, editorial feel.
+                paragraphs inside the footer are styled with a small font size, improving clarity and visual balance thanks to spacing. The last rule <i>.site-footer p:last-child</i> removes unnecessary spacing paragraph, ensuring a clean and visually consistent footer layout. 
+            </p>
+        </div>
+        <div class="footer-images">
+            <img src="f.pres.png" alt="Footer Image">
+        </div>
+     </section>
+
+
+        <section id="slide-link" class="slide-link">
+            <div class="link-text-box">
+                <h2>Position linked</h2>
+                <p>The hyperlink enhances usability by providing direct access to location information without interrupting the navigation flow.
+                    The href attribute defines the destination of the hyperlink.
+                    In this case, it points to an external Google Maps link, allowing users to access the physical location of Dream Milan.
+                    Using an external link reinforces the connection between the digital project and its real-world presence, improving usability and credibility.
+                    The <i>target="_blank"</i> attribute opens the link in a new browser tab, ensuring that users do not leave the website while accessing location information.
+                </p>
+            </div>
+            <div class="link-images">
+                <img src="f2.pres.png" alt="Link Image">
+            </div>
+        </section>
+
+    </main>
+    <div class="controls">
+        <button onclick="prev()">&lt;</button>
+        <button onclick="next()">&gt;</button>
+    </div>
+ <script src="script.js"></script>
+
+
+</body>
+</html>
